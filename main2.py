@@ -1,5 +1,7 @@
 import streamlit as st
 
+st.set_page_config(page_title="계산기", page_icon="🧮")
+
 st.title("🧮 계산기")
 
 # 숫자 입력
@@ -8,12 +10,12 @@ num2 = st.number_input("두 번째 숫자", value=0.0)
 
 # 연산 선택
 operation = st.selectbox(
-    "연산",
+    "연산 선택",
     ["+", "-", "*", "/"]
 )
 
-# 계산
-if st.button("계산"):
+# 계산 버튼
+if st.button("계산하기"):
 
     if operation == "+":
         result = num1 + num2
